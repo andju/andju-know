@@ -15,11 +15,12 @@ An overview of my "most-copied" git commands.
 
 ## Branches
 
-| Task                   | Command                                 |
-| ---------------------- | --------------------------------------- |
-| Delete branch (safe)   | `git branch -d $branch_name`            |
-| Delete branch (force)  | `git branch -D $branch_name`            |
-| Delete branch (remote) | `git push origin --delete $branch_name` |
+| Task                           | Command                                 |
+| ------------------------------ | --------------------------------------- |
+| Create branch and switch to it | `git switch -c $branch-name`            |
+| Delete branch (safe)           | `git branch -d $branch_name`            |
+| Delete branch (force)          | `git branch -D $branch_name`            |
+| Delete branch (remote)         | `git push origin --delete $branch_name` |
 
 ## Commits
 
